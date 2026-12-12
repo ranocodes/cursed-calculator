@@ -5,21 +5,10 @@ it a cusrsed calculator that refuses to your math home by gaslighting you about 
 
 i built this calculator because i saw someone made a curse calculator that gives wrong answer all the time on the Phantom Hackclub Explore page and i fall in love with the idea.So i think of building this instead making same project as him.
 
-### "features" i added
-- **evasive `=` button:** hovering over equals triggers a 60% chance for it to teleport away from the cursor.
-- **ergonomic keypad shuffling:** every few clicks, my script scrambles the CSS grid children so muscle memory becomes completely useless.
-- **input gaslighting:** 25% of the time, clicking a number types `(n + 1) % 10` instead and asks *"You meant X, right?"*
-- **sabotaged clear (`C`):** half the time, pressing clear concatenates `999` onto the equation instead of wiping the screen.
-- **80085 mode & terrible math:** `1+1` evaluates to `11`, dividing by zero flips my entire UI upside down (`rotate(180deg)`), and normal equations randomly suffer from off-by-one errors or tell you to `"Ask Google"`.
-
----
-
-## tech stack & how i built it
-
-i built this with just vanila html,css and javascript:
-- **CSS Grid & Transitions:** i used `grid-row: span 2` and `grid-column: span 2` for a classic keypad layout, which creates hilarious layout chaos when my `shuffleButtons()` function randomly re-appends DOM nodes into the grid.
-- **DOM Manipulation & Math.random():** i gated almost every event listener behind probability thresholds so it's impossible to predict when the UI will betray you.
-- **challenges i faced:** at first, the `=` button kept flying completely off-screen into the void when dodging. i fixed this by bounding `translate(x, y)` to `±70px` so it stays just within reach (barely).
+## tech stack
+- HTML
+- CSS
+- JAVASCRIPT
 
 ## 🚀 run my project locally
 
