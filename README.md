@@ -5,6 +5,11 @@ it a cusrsed calculator that refuses to your math home by gaslighting you about 
 
 i built this calculator because i saw someone made a curse calculator that gives wrong answer all the time on the Phantom Hackclub Explore page and i fall in love with the idea.So i think of building this instead making same project as him.
 
+## Screenshoot
+
+![Screenshot 1](ScreenShot%20Tool%20-20261217120749.png)
+![Screenshot 2](ScreenShot%20Tool%20-20261217121029.png)
+
 ## tech stack
 - HTML
 - CSS
